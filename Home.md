@@ -117,7 +117,13 @@ La motivación mediante puntajes y rachas
 <a data-start="12298" data-end="12380" rel="noopener" target="_new" class="decorated-link" href="https://drive.google.com/file/d/1GJ712M0ehuvSGrHYQc8CSWEx8SbjrupU/view?usp=sharing">https://drive.google.com/file/d/1GJ712M0ehuvSGrHYQc8CSWEx8SbjrupU/view?usp=sharing<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" aria-hidden="true" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><use href="/cdn/assets/sprites-core-lbtco6v1.svg#304883" fill="currentColor"></use></svg></span></a></p>
 <hr data-start="12384" data-end="12387">
 <h2 data-section-id="ycv1w" data-start="12389" data-end="12414">4. Diagrama de Procesos</h2>
-<p data-start="12416" data-end="12730">&lt; Debe mostrar el flujo principal de trabajo del sistema, destacando actividades y decisiones relevantes. Se busca tener claridad sobre el funcionamiento general antes de pasar al diseño detallado. Represente el flujo de trabajo principal del sistema en un diagrama comprensible, destacando los procesos clave. &gt;</p>
+<p data-start="12416" data-end="12730">&lt;Para el Sistema de Gestión de Tareas Domésticas, el siguiente diagrama de procesos modela el flujo general de la aplicación bajo el estándar BPMN 2.0. El diagrama está organizado en cuatro carriles que representan los actores principales del sistema: el usuario no autenticado, el sistema, el administrador del grupo familiar y el miembro del grupo familiar.
+
+El flujo inicia con el acceso y autenticación del usuario, continúa con la configuración del grupo familiar y la gestión de tareas domésticas, incluyendo su ciclo de vida completo desde la creación hasta el vencimiento o completitud, y finaliza con la consulta de reportes e historial de desempeño. Cada acción está alineada con las épicas e historias de usuario definidas en el backlog del proyecto.
+
+PDF Diagrama de Procesos: https://drive.google.com/file/d/1teD_hr_C93U0JRPwGNCHk2bC-ZzL-SKJ/view?usp=sharing 
+
+Diagrama de procesos:  https://lucid.app/lucidchart/f9863759-34ec-4ee0-b849-f1a0c7073b52/edit?viewport_loc=247%2C262%2C3898%2C2202%2C0_0&invitationId=inv_f6848588-bfa3-4118-8a60-b41428d4b4b7  &gt;</p>
 <hr data-start="12732" data-end="12735">
 <h1 data-section-id="1lqzpmp" data-start="12737" data-end="12780">3. Requerimientos y Experiencia de Usuario</h1>
 <hr data-start="12782" data-end="12785">
