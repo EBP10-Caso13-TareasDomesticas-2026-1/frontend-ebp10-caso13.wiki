@@ -6,7 +6,7 @@ El sistema implementado en el backend, fue desarrollado con Spring Boot 4.0.4 so
 
 ## Cliente de pruebas
 
-Durante el Sprint 1 no existe frontend. El sistema es consumido desde Postman o el navegador, que envían peticiones HTTP a localhost:8080 para verificar que los endpoints respondan correctamente y que la conexión con PostgreSQL funcione. 
+Durante el Sprint 1, el sistema es consumido desde Postman o el navegador, que envían peticiones HTTP a localhost:8080 para verificar que los endpoints respondan correctamente y que la conexión con PostgreSQL funcione. 
 
 ## Capa de backend — Spring Boot 4.0.4 · Java 17 · Maven
 
