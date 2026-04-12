@@ -116,3 +116,16 @@ https://www.figma.com/board/6MUzgflZwxUULKDTTNvD2B/Diagrama-Arquitectura?node-id
 
 ### PDF diagrama de despliegue:
 https://drive.google.com/file/d/1dABOvw2hFmgwpHmCD6XxBCKRzUpSwvaf/view?usp=sharing  
+
+---
+
+## 2. Diseño Estático - Diagrama de Clases
+
+El diagrama de clases representa la arquitectura del sistema de gestión de tareas domésticas organizada en capas: controlador, servicios, repositorios y entidades. En él se modelan componentes clave como Usuario, Grupo, MiembroGrupo, Rol y Sesión, junto con sus atributos, métodos y relaciones, reflejando tanto la estructura de datos como la lógica del sistema.
+
+Se evidencia la separación de responsabilidades entre capas, donde los controladores gestionan las solicitudes, los servicios contienen la lógica de negocio, los repositorios manejan el acceso a datos y las entidades representan el dominio. Además, se incluyen relaciones entre clases con sus respectivas dependencias, mostrando cómo interactúan los diferentes componentes para soportar funcionalidades como registro, autenticación, creación de grupos e incorporación de miembros.
+
+Este diseño aplica principios de programación orientada a objetos como encapsulamiento y abstracción, y sigue buenas prácticas como bajo acoplamiento y alta cohesión, lo que facilita la mantenibilidad, escalabilidad y evolución del sistema.
+
+Imagen PNG diagrama de clases: https://drive.google.com/file/d/1377V9a3rWdHrRUPGG8e96361uTQRnrpy/view?usp=sharing 
+Link diagrama de clases [draw.io](http://draw.io/): https://drive.google.com/file/d/1HsEOaSa2Mies9hUGEfHZwESTmyiyFFBw/view?usp=sharing
